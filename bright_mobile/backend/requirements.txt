@@ -1,0 +1,10 @@
+Flask
+flask-cors
+mysql-connector-python
+python-dotenv
+numpy
+pandas
+scikit-learn
+opencv-python
+Pillow
+torch

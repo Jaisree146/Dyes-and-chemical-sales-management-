@@ -1,0 +1,83 @@
+# Dye Color Recommendation Backend — Setup Summary
+
+## Structure
+
+```
+d:\bright_traders\backend\
+├── app.py                       ← Flask API (single file, all logic)
+├── chemical_lab_reference.csv   ← 28 chemicals across 6 groups
+├── dye_group_model.pkl          ← Trained ML model + scalers
+├── requirements.txt             ← Python dependencies
+├── .env                         ← Environment config
+└── .gitignore
+```
+
+## What It Does
+
+```mermaid
+flowchart LR
+    A["📱 Flutter App\n sends image"] --> B["🖼️ Extract\n Dominant RGB\n (KMeans k=3)"]
+    B --> C["🎨 Convert\n RGB → CIE-LAB"]
+    C --> D["🤖 ML Model\n Predict 6 Group\n Proportions"]
+    D --> E["📊 Top 3 Groups\n + Best Chemical\n (min ΔE)"]
+    E --> F["📦 JSON Response"]
+```
+
+## API Endpoints
+
+| Method | Path | Description |
+|--------|------|-------------|
+| `GET` | `/` | Health check — confirms model & CSV are loaded |
+| `POST` | `/api/recommend` | **Main endpoint** — send image, get recommendations |
+
+### `POST /api/recommend`
+
+**Request:** `multipart/form-data` with field `image`
+
+**Response:**
+```json
+{
+  "target_lab": [74.88, 2.01, 66.9],
+  "recommendations": [
+    {
+      "group": "Yellow",
+      "percentage": 57.68,
+      "chemical": "YELLOW K-GL",
+      "delta_e": 9.1234
+    },
+    {
+      "group": "Orange",
+      "percentage": 23.03,
+      "chemical": "REMAZOL ORANGE SAM",
+      "delta_e": 12.5678
+    },
+    {
+      "group": "Blue",
+      "percentage": 6.26,
+      "chemical": "BLUE CA",
+      "delta_e": 127.4164
+    }
+  ]
+}
+```
+
+## How to Run
+
+```powershell
+# Start the server
+D:\Python312\python.exe app.py
+# Server runs on http://localhost:5000
+```
+
+## Python Installation
+
+> [!NOTE]
+> Python 3.12.8 was installed to [D:\Python312\python.exe](file:///Python312/python.exe).
+> All pip packages are installed globally in that Python.
+
+## Verified ✅
+
+- Health endpoint returns `"status": "healthy"` with 28 chemicals loaded
+- Recommendation endpoint tested with a yellow test image — predicted Yellow group at 57.68%, Orange at 23.03%
+- Model loads correctly from pickle (model + x_scaler + y_scaler)
+- CIE76 Delta-E matching works against all 28 chemicals

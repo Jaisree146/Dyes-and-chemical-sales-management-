@@ -1,0 +1,37 @@
+dye_name,L,a,b,category,fabric,available
+Reactive Red 120,45,60,25,Reactive,Cotton,1
+Reactive Red 195,48,58,22,Reactive,Cotton,1
+Disperse Red 60,50,55,20,Disperse,Polyester,1
+Vat Red 10,42,62,30,Vat,Cotton,1
+Reactive Blue 19,32,10,-45,Reactive,Cotton,0
+Reactive Blue 4,35,8,-42,Reactive,Cotton,1
+Disperse Blue 56,38,5,-48,Disperse,Polyester,1
+Vat Blue 4,30,9,-40,Vat,Cotton,1
+Reactive Yellow 145,75,-5,65,Reactive,Cotton,1
+Reactive Yellow 86,72,-3,60,Reactive,Cotton,1
+Disperse Yellow 54,70,-2,58,Disperse,Polyester,1
+Vat Yellow 2,68,-4,55,Vat,Cotton,1
+Reactive Green 12,60,-55,35,Reactive,Cotton,1
+Disperse Green 9,58,-50,30,Disperse,Polyester,1
+Vat Green 3,55,-48,28,Vat,Cotton,1
+Reactive Orange 13,65,45,70,Reactive,Cotton,1
+Disperse Orange 25,63,42,68,Disperse,Polyester,1
+Vat Orange 5,60,40,65,Vat,Cotton,1
+Reactive Violet 5,40,30,-40,Reactive,Cotton,1
+Disperse Violet 28,38,28,-38,Disperse,Polyester,1
+Black Dye Standard,20,0,0,Universal,All,1
+Deep Black Premium,18,1,-2,Universal,All,1
+Carbon Black Shade,15,0,0,Universal,All,1
+Optical White,95,0,0,Auxiliary,All,1
+Soft White,90,1,1,Auxiliary,All,1
+Light Blue 21,70,5,-30,Reactive,Cotton,1
+Sky Blue 33,75,2,-25,Reactive,Cotton,1
+Dark Navy Blue,25,10,-60,Reactive,Cotton,1
+Bright Pink Dye,60,70,20,Reactive,Cotton,1
+Magenta Shade,55,75,15,Reactive,Cotton,1
+Olive Green Dye,55,-40,30,Reactive,Cotton,1
+Forest Green Shade,50,-60,25,Reactive,Cotton,1
+Golden Yellow,80,-10,80,Reactive,Cotton,1
+Mustard Yellow,65,-5,50,Reactive,Cotton,1
+Chocolate Brown,40,20,30,Reactive,Cotton,1
+Dark Brown Shade,30,15,20,Reactive,Cotton,1

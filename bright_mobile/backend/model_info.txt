@@ -1,0 +1,51 @@
+=== DYE NAMES ===
+  0: Reactive Red 120
+  1: Reactive Red 195
+  2: Disperse Red 60
+  3: Vat Red 10
+  4: Reactive Blue 19
+  5: Reactive Blue 4
+  6: Disperse Blue 56
+  7: Vat Blue 4
+  8: Reactive Yellow 145
+  9: Reactive Yellow 86
+  10: Disperse Yellow 54
+  11: Vat Yellow 2
+  12: Reactive Green 12
+  13: Disperse Green 9
+  14: Vat Green 3
+  15: Reactive Orange 13
+  16: Disperse Orange 25
+  17: Vat Orange 5
+  18: Reactive Violet 5
+  19: Disperse Violet 28
+  20: Black Dye Standard
+  21: Deep Black Premium
+  22: Carbon Black Shade
+  23: Optical White
+  24: Soft White
+  25: Light Blue 21
+  26: Sky Blue 33
+  27: Dark Navy Blue
+  28: Bright Pink Dye
+  29: Magenta Shade
+  30: Olive Green Dye
+  31: Forest Green Shade
+  32: Golden Yellow
+  33: Mustard Yellow
+  34: Chocolate Brown
+  35: Dark Brown Shade
+
+=== SCALER ===
+mean: [52.82338090730578, 14.111411225930997, 11.925963185611758]
+scale: [26.941476206426344, 35.08916787506631, 47.20718672718164]
+
+=== STATE DICT ===
+  net.0.weight: torch.Size([32, 3])
+  net.0.bias: torch.Size([32])
+  net.2.weight: torch.Size([64, 32])
+  net.2.bias: torch.Size([64])
+  net.4.weight: torch.Size([36, 64])
+  net.4.bias: torch.Size([36])
+
+Num dyes: 36
